@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import Image from "next/image";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import * as z from "zod";
@@ -137,10 +138,11 @@ export default function NovedadesForm({
                 >
                   {selectedImage ? (
                     <div className="relative w-full h-full">
-                      <img
+                      <Image
                         src={selectedImage}
                         alt="Vista previa"
-                        className="w-full h-full object-cover rounded-lg"
+                        fill
+                        className="object-cover rounded-lg"
                       />
                       <div className="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center opacity-0 hover:opacity-100 transition-opacity rounded-lg">
                         <Upload className="w-8 h-8 text-white" />

@@ -231,7 +231,7 @@ export default function CarritoDrawer({
                         )}
                         {item.especificaciones.aclaraciones && (
                           <p className="text-blue-600 italic">
-                            "{item.especificaciones.aclaraciones}"
+                            &ldquo;{item.especificaciones.aclaraciones}&rdquo;
                           </p>
                         )}
                         <p className="font-medium text-primary">
@@ -399,7 +399,7 @@ export default function CarritoDrawer({
                   <div className="text-xs text-blue-700 bg-blue-100 p-2 rounded">
                     <p className="font-medium mb-1">📋 Instrucciones:</p>
                     <p>1. Realiza la transferencia con los datos mostrados</p>
-                    <p>2. Confirma tu pedido haciendo clic en "Realizar Pedido"</p>
+                    <p>2. Confirma tu pedido haciendo clic en &ldquo;Realizar Pedido&rdquo;</p>
                     <p>3. Te notificaremos cuando esté listo para retirar</p>
                   </div>
                 </div>
